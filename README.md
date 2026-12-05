@@ -343,6 +343,7 @@ Leetcode Problems
 | [3501-maximize-active-section-with-trade-ii](https://github.com/UdayKiranPadhy/Leetcode/tree/main/3501-maximize-active-section-with-trade-ii/) | Hard |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/UdayKiranPadhy/Leetcode/tree/main/3517-smallest-palindromic-rearrangement-i/) | Medium |
 | [3518-smallest-palindromic-rearrangement-ii](https://github.com/UdayKiranPadhy/Leetcode/tree/main/3518-smallest-palindromic-rearrangement-ii/) | Hard |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/UdayKiranPadhy/Leetcode/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/UdayKiranPadhy/Leetcode/tree/main/3720-lexicographically-smallest-permutation-greater-than-target/) | Medium |
 | [3734-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/UdayKiranPadhy/Leetcode/tree/main/3734-lexicographically-smallest-palindromic-permutation-greater-than-target/) | Hard |
 | [3756-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/UdayKiranPadhy/Leetcode/tree/main/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii/) | Medium |
@@ -373,6 +374,7 @@ Leetcode Problems
 | [2946-matrix-similarity-after-cyclic-shifts](https://github.com/UdayKiranPadhy/Leetcode/tree/main/2946-matrix-similarity-after-cyclic-shifts/) | Easy |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/UdayKiranPadhy/Leetcode/tree/main/3069-distribute-elements-into-two-arrays-i/) | Easy |
 | [3498-reverse-degree-of-a-string](https://github.com/UdayKiranPadhy/Leetcode/tree/main/3498-reverse-degree-of-a-string/) | Easy |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/UdayKiranPadhy/Leetcode/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3653-xor-after-range-multiplication-queries-i](https://github.com/UdayKiranPadhy/Leetcode/tree/main/3653-xor-after-range-multiplication-queries-i/) | Medium |
 | [3838-weighted-word-mapping](https://github.com/UdayKiranPadhy/Leetcode/tree/main/3838-weighted-word-mapping/) | Easy |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/UdayKiranPadhy/Leetcode/tree/main/3867-sum-of-gcd-of-formed-pairs/) | Medium |
@@ -903,6 +905,7 @@ Leetcode Problems
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/UdayKiranPadhy/Leetcode/tree/main/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/UdayKiranPadhy/Leetcode/tree/main/2130-maximum-twin-sum-of-a-linked-list/) | Medium |
 | [2751-robot-collisions](https://github.com/UdayKiranPadhy/Leetcode/tree/main/2751-robot-collisions/) | Hard |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/UdayKiranPadhy/Leetcode/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
