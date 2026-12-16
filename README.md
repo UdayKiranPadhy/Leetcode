@@ -178,6 +178,7 @@ Leetcode Problems
 | [3727-maximum-alternating-sum-of-squares](https://github.com/UdayKiranPadhy/Leetcode/tree/main/3727-maximum-alternating-sum-of-squares/) | Medium |
 | [3731-find-missing-elements](https://github.com/UdayKiranPadhy/Leetcode/tree/main/3731-find-missing-elements/) | Easy |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/UdayKiranPadhy/Leetcode/tree/main/3737-count-subarrays-with-majority-element-i/) | Medium |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/UdayKiranPadhy/Leetcode/tree/main/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
 | [3739-count-subarrays-with-majority-element-ii](https://github.com/UdayKiranPadhy/Leetcode/tree/main/3739-count-subarrays-with-majority-element-ii/) | Hard |
 | [3740-minimum-distance-between-three-equal-elements-i](https://github.com/UdayKiranPadhy/Leetcode/tree/main/3740-minimum-distance-between-three-equal-elements-i/) | Easy |
 | [3741-minimum-distance-between-three-equal-elements-ii](https://github.com/UdayKiranPadhy/Leetcode/tree/main/3741-minimum-distance-between-three-equal-elements-ii/) | Medium |
@@ -548,6 +549,7 @@ Leetcode Problems
 | [3665-twisted-mirror-path-count](https://github.com/UdayKiranPadhy/Leetcode/tree/main/3665-twisted-mirror-path-count/) | Medium |
 | [3693-climbing-stairs-ii](https://github.com/UdayKiranPadhy/Leetcode/tree/main/3693-climbing-stairs-ii/) | Medium |
 | [3700-number-of-zigzag-arrays-ii](https://github.com/UdayKiranPadhy/Leetcode/tree/main/3700-number-of-zigzag-arrays-ii/) | Hard |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/UdayKiranPadhy/Leetcode/tree/main/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
 | [3742-maximum-path-score-in-a-grid](https://github.com/UdayKiranPadhy/Leetcode/tree/main/3742-maximum-path-score-in-a-grid/) | Medium |
 | [3751-total-waviness-of-numbers-in-range-i](https://github.com/UdayKiranPadhy/Leetcode/tree/main/3751-total-waviness-of-numbers-in-range-i/) | Medium |
 | [3753-total-waviness-of-numbers-in-range-ii](https://github.com/UdayKiranPadhy/Leetcode/tree/main/3753-total-waviness-of-numbers-in-range-ii/) | Hard |
